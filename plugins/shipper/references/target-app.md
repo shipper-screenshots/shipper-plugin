@@ -4,6 +4,10 @@ Owner: **Agent Shipping / ASC Context Authority**. Repository candidate; install
 
 Read this reference only when the requested workflow needs ASC context. Its [decision policy](target-app-policy.json) is the canonical finite action table used by repository fixtures; consume it with this guidance. It is packaged knowledge, not a new runtime, resolver, cache, session owner or project store. The current live [Target schemas](mcp-mutation-contract.json) and Core responses remain executable authority; never manufacture policy facts as MCP trust flags.
 
+## Public app association without an API key
+
+When the user wants only to associate the project with a public App Store listing, use `search_public_apps` with their app name or App Store URL and storefront country, then `link_public_app` with an explicitly identified observed `candidateRef` and its `expectedProjectRevision`. Read the [Editor v1.3 reference](editor-v1.3.md) for reconciliation. Public search/link needs no API key or PRO entitlement and does not discover an authenticated Target, versions, locales or publishing authority. It is not a substitute for the Target policy below. Preserve an existing matching publishing Target; a conflicting Target requires user resolution. Do not select the first search result when identity is ambiguous.
+
 ## Activation and handoff from Autonomy
 
 First finish existing prepare-shipper at the exact workable project/session. Do not add Target to preparation, project creation/opening or readiness. A project without Target remains valid. Reuse that exact session; no project recreation to repair Target.

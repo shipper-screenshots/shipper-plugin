@@ -857,6 +857,96 @@
                     "minLength": 1,
                     "type": "string"
                   },
+                  "effects": {
+                    "additionalProperties": false,
+                    "minProperties": 1,
+                    "properties": {
+                      "borderColor": {
+                        "additionalProperties": false,
+                        "properties": {
+                          "alpha": {
+                            "maximum": 1,
+                            "minimum": 0,
+                            "type": "number"
+                          },
+                          "blue": {
+                            "maximum": 1,
+                            "minimum": 0,
+                            "type": "number"
+                          },
+                          "green": {
+                            "maximum": 1,
+                            "minimum": 0,
+                            "type": "number"
+                          },
+                          "red": {
+                            "maximum": 1,
+                            "minimum": 0,
+                            "type": "number"
+                          }
+                        },
+                        "required": [
+                          "red",
+                          "green",
+                          "blue",
+                          "alpha"
+                        ],
+                        "type": "object"
+                      },
+                      "borderWidth": {
+                        "minimum": 0,
+                        "type": "number"
+                      },
+                      "shadowBlur": {
+                        "minimum": 0,
+                        "type": "number"
+                      },
+                      "shadowColor": {
+                        "additionalProperties": false,
+                        "properties": {
+                          "alpha": {
+                            "maximum": 1,
+                            "minimum": 0,
+                            "type": "number"
+                          },
+                          "blue": {
+                            "maximum": 1,
+                            "minimum": 0,
+                            "type": "number"
+                          },
+                          "green": {
+                            "maximum": 1,
+                            "minimum": 0,
+                            "type": "number"
+                          },
+                          "red": {
+                            "maximum": 1,
+                            "minimum": 0,
+                            "type": "number"
+                          }
+                        },
+                        "required": [
+                          "red",
+                          "green",
+                          "blue",
+                          "alpha"
+                        ],
+                        "type": "object"
+                      },
+                      "shadowOffsetX": {
+                        "type": "number"
+                      },
+                      "shadowOffsetY": {
+                        "type": "number"
+                      },
+                      "shadowOpacity": {
+                        "maximum": 1,
+                        "minimum": 0,
+                        "type": "number"
+                      }
+                    },
+                    "type": "object"
+                  },
                   "fill": {
                     "oneOf": [
                       {
@@ -1061,6 +1151,96 @@
                     "minLength": 1,
                     "type": "string"
                   },
+                  "effects": {
+                    "additionalProperties": false,
+                    "minProperties": 1,
+                    "properties": {
+                      "borderColor": {
+                        "additionalProperties": false,
+                        "properties": {
+                          "alpha": {
+                            "maximum": 1,
+                            "minimum": 0,
+                            "type": "number"
+                          },
+                          "blue": {
+                            "maximum": 1,
+                            "minimum": 0,
+                            "type": "number"
+                          },
+                          "green": {
+                            "maximum": 1,
+                            "minimum": 0,
+                            "type": "number"
+                          },
+                          "red": {
+                            "maximum": 1,
+                            "minimum": 0,
+                            "type": "number"
+                          }
+                        },
+                        "required": [
+                          "red",
+                          "green",
+                          "blue",
+                          "alpha"
+                        ],
+                        "type": "object"
+                      },
+                      "borderWidth": {
+                        "minimum": 0,
+                        "type": "number"
+                      },
+                      "shadowBlur": {
+                        "minimum": 0,
+                        "type": "number"
+                      },
+                      "shadowColor": {
+                        "additionalProperties": false,
+                        "properties": {
+                          "alpha": {
+                            "maximum": 1,
+                            "minimum": 0,
+                            "type": "number"
+                          },
+                          "blue": {
+                            "maximum": 1,
+                            "minimum": 0,
+                            "type": "number"
+                          },
+                          "green": {
+                            "maximum": 1,
+                            "minimum": 0,
+                            "type": "number"
+                          },
+                          "red": {
+                            "maximum": 1,
+                            "minimum": 0,
+                            "type": "number"
+                          }
+                        },
+                        "required": [
+                          "red",
+                          "green",
+                          "blue",
+                          "alpha"
+                        ],
+                        "type": "object"
+                      },
+                      "shadowOffsetX": {
+                        "type": "number"
+                      },
+                      "shadowOffsetY": {
+                        "type": "number"
+                      },
+                      "shadowOpacity": {
+                        "maximum": 1,
+                        "minimum": 0,
+                        "type": "number"
+                      }
+                    },
+                    "type": "object"
+                  },
                   "opacity": {
                     "maximum": 1,
                     "minimum": 0,
@@ -1132,10 +1312,239 @@
                     "minimum": 0,
                     "type": "number"
                   },
+                  "effects": {
+                    "additionalProperties": false,
+                    "minProperties": 1,
+                    "properties": {
+                      "borderColor": {
+                        "additionalProperties": false,
+                        "properties": {
+                          "alpha": {
+                            "maximum": 1,
+                            "minimum": 0,
+                            "type": "number"
+                          },
+                          "blue": {
+                            "maximum": 1,
+                            "minimum": 0,
+                            "type": "number"
+                          },
+                          "green": {
+                            "maximum": 1,
+                            "minimum": 0,
+                            "type": "number"
+                          },
+                          "red": {
+                            "maximum": 1,
+                            "minimum": 0,
+                            "type": "number"
+                          }
+                        },
+                        "required": [
+                          "red",
+                          "green",
+                          "blue",
+                          "alpha"
+                        ],
+                        "type": "object"
+                      },
+                      "borderWidth": {
+                        "minimum": 0,
+                        "type": "number"
+                      },
+                      "shadowBlur": {
+                        "minimum": 0,
+                        "type": "number"
+                      },
+                      "shadowColor": {
+                        "additionalProperties": false,
+                        "properties": {
+                          "alpha": {
+                            "maximum": 1,
+                            "minimum": 0,
+                            "type": "number"
+                          },
+                          "blue": {
+                            "maximum": 1,
+                            "minimum": 0,
+                            "type": "number"
+                          },
+                          "green": {
+                            "maximum": 1,
+                            "minimum": 0,
+                            "type": "number"
+                          },
+                          "red": {
+                            "maximum": 1,
+                            "minimum": 0,
+                            "type": "number"
+                          }
+                        },
+                        "required": [
+                          "red",
+                          "green",
+                          "blue",
+                          "alpha"
+                        ],
+                        "type": "object"
+                      },
+                      "shadowOffsetX": {
+                        "type": "number"
+                      },
+                      "shadowOffsetY": {
+                        "type": "number"
+                      },
+                      "shadowOpacity": {
+                        "maximum": 1,
+                        "minimum": 0,
+                        "type": "number"
+                      }
+                    },
+                    "type": "object"
+                  },
+                  "fill": {
+                    "oneOf": [
+                      {
+                        "additionalProperties": false,
+                        "properties": {
+                          "color": {
+                            "additionalProperties": false,
+                            "properties": {
+                              "alpha": {
+                                "maximum": 1,
+                                "minimum": 0,
+                                "type": "number"
+                              },
+                              "blue": {
+                                "maximum": 1,
+                                "minimum": 0,
+                                "type": "number"
+                              },
+                              "green": {
+                                "maximum": 1,
+                                "minimum": 0,
+                                "type": "number"
+                              },
+                              "red": {
+                                "maximum": 1,
+                                "minimum": 0,
+                                "type": "number"
+                              }
+                            },
+                            "required": [
+                              "red",
+                              "green",
+                              "blue",
+                              "alpha"
+                            ],
+                            "type": "object"
+                          },
+                          "kind": {
+                            "enum": [
+                              "solid"
+                            ],
+                            "type": "string"
+                          }
+                        },
+                        "required": [
+                          "kind",
+                          "color"
+                        ],
+                        "type": "object"
+                      },
+                      {
+                        "additionalProperties": false,
+                        "properties": {
+                          "endColor": {
+                            "additionalProperties": false,
+                            "properties": {
+                              "alpha": {
+                                "maximum": 1,
+                                "minimum": 0,
+                                "type": "number"
+                              },
+                              "blue": {
+                                "maximum": 1,
+                                "minimum": 0,
+                                "type": "number"
+                              },
+                              "green": {
+                                "maximum": 1,
+                                "minimum": 0,
+                                "type": "number"
+                              },
+                              "red": {
+                                "maximum": 1,
+                                "minimum": 0,
+                                "type": "number"
+                              }
+                            },
+                            "required": [
+                              "red",
+                              "green",
+                              "blue",
+                              "alpha"
+                            ],
+                            "type": "object"
+                          },
+                          "kind": {
+                            "enum": [
+                              "gradient"
+                            ],
+                            "type": "string"
+                          },
+                          "startColor": {
+                            "additionalProperties": false,
+                            "properties": {
+                              "alpha": {
+                                "maximum": 1,
+                                "minimum": 0,
+                                "type": "number"
+                              },
+                              "blue": {
+                                "maximum": 1,
+                                "minimum": 0,
+                                "type": "number"
+                              },
+                              "green": {
+                                "maximum": 1,
+                                "minimum": 0,
+                                "type": "number"
+                              },
+                              "red": {
+                                "maximum": 1,
+                                "minimum": 0,
+                                "type": "number"
+                              }
+                            },
+                            "required": [
+                              "red",
+                              "green",
+                              "blue",
+                              "alpha"
+                            ],
+                            "type": "object"
+                          }
+                        },
+                        "required": [
+                          "kind",
+                          "startColor",
+                          "endColor"
+                        ],
+                        "type": "object"
+                      }
+                    ]
+                  },
                   "opacity": {
                     "maximum": 1,
                     "minimum": 0,
                     "type": "number"
+                  },
+                  "originalColors": {
+                    "enum": [
+                      true
+                    ],
+                    "type": "boolean"
                   },
                   "placement": {
                     "additionalProperties": false,
@@ -1223,6 +1632,38 @@
                   "minLength": 1,
                   "type": "string"
                 },
+                "frameColor": {
+                  "additionalProperties": false,
+                  "properties": {
+                    "alpha": {
+                      "maximum": 1,
+                      "minimum": 0,
+                      "type": "number"
+                    },
+                    "blue": {
+                      "maximum": 1,
+                      "minimum": 0,
+                      "type": "number"
+                    },
+                    "green": {
+                      "maximum": 1,
+                      "minimum": 0,
+                      "type": "number"
+                    },
+                    "red": {
+                      "maximum": 1,
+                      "minimum": 0,
+                      "type": "number"
+                    }
+                  },
+                  "required": [
+                    "red",
+                    "green",
+                    "blue",
+                    "alpha"
+                  ],
+                  "type": "object"
+                },
                 "isVisible": {
                   "type": "boolean"
                 },
@@ -1269,7 +1710,8 @@
                 "style": {
                   "enum": [
                     "realDevice",
-                    "basic"
+                    "basic",
+                    "ui"
                   ],
                   "type": "string"
                 },
@@ -1316,6 +1758,96 @@
                       "blue",
                       "alpha"
                     ],
+                    "type": "object"
+                  },
+                  "effects": {
+                    "additionalProperties": false,
+                    "minProperties": 1,
+                    "properties": {
+                      "borderColor": {
+                        "additionalProperties": false,
+                        "properties": {
+                          "alpha": {
+                            "maximum": 1,
+                            "minimum": 0,
+                            "type": "number"
+                          },
+                          "blue": {
+                            "maximum": 1,
+                            "minimum": 0,
+                            "type": "number"
+                          },
+                          "green": {
+                            "maximum": 1,
+                            "minimum": 0,
+                            "type": "number"
+                          },
+                          "red": {
+                            "maximum": 1,
+                            "minimum": 0,
+                            "type": "number"
+                          }
+                        },
+                        "required": [
+                          "red",
+                          "green",
+                          "blue",
+                          "alpha"
+                        ],
+                        "type": "object"
+                      },
+                      "borderWidth": {
+                        "minimum": 0,
+                        "type": "number"
+                      },
+                      "shadowBlur": {
+                        "minimum": 0,
+                        "type": "number"
+                      },
+                      "shadowColor": {
+                        "additionalProperties": false,
+                        "properties": {
+                          "alpha": {
+                            "maximum": 1,
+                            "minimum": 0,
+                            "type": "number"
+                          },
+                          "blue": {
+                            "maximum": 1,
+                            "minimum": 0,
+                            "type": "number"
+                          },
+                          "green": {
+                            "maximum": 1,
+                            "minimum": 0,
+                            "type": "number"
+                          },
+                          "red": {
+                            "maximum": 1,
+                            "minimum": 0,
+                            "type": "number"
+                          }
+                        },
+                        "required": [
+                          "red",
+                          "green",
+                          "blue",
+                          "alpha"
+                        ],
+                        "type": "object"
+                      },
+                      "shadowOffsetX": {
+                        "type": "number"
+                      },
+                      "shadowOffsetY": {
+                        "type": "number"
+                      },
+                      "shadowOpacity": {
+                        "maximum": 1,
+                        "minimum": 0,
+                        "type": "number"
+                      }
+                    },
                     "type": "object"
                   },
                   "fill": {
@@ -2092,6 +2624,96 @@
                         "minLength": 1,
                         "type": "string"
                       },
+                      "effects": {
+                        "additionalProperties": false,
+                        "minProperties": 1,
+                        "properties": {
+                          "borderColor": {
+                            "additionalProperties": false,
+                            "properties": {
+                              "alpha": {
+                                "maximum": 1,
+                                "minimum": 0,
+                                "type": "number"
+                              },
+                              "blue": {
+                                "maximum": 1,
+                                "minimum": 0,
+                                "type": "number"
+                              },
+                              "green": {
+                                "maximum": 1,
+                                "minimum": 0,
+                                "type": "number"
+                              },
+                              "red": {
+                                "maximum": 1,
+                                "minimum": 0,
+                                "type": "number"
+                              }
+                            },
+                            "required": [
+                              "red",
+                              "green",
+                              "blue",
+                              "alpha"
+                            ],
+                            "type": "object"
+                          },
+                          "borderWidth": {
+                            "minimum": 0,
+                            "type": "number"
+                          },
+                          "shadowBlur": {
+                            "minimum": 0,
+                            "type": "number"
+                          },
+                          "shadowColor": {
+                            "additionalProperties": false,
+                            "properties": {
+                              "alpha": {
+                                "maximum": 1,
+                                "minimum": 0,
+                                "type": "number"
+                              },
+                              "blue": {
+                                "maximum": 1,
+                                "minimum": 0,
+                                "type": "number"
+                              },
+                              "green": {
+                                "maximum": 1,
+                                "minimum": 0,
+                                "type": "number"
+                              },
+                              "red": {
+                                "maximum": 1,
+                                "minimum": 0,
+                                "type": "number"
+                              }
+                            },
+                            "required": [
+                              "red",
+                              "green",
+                              "blue",
+                              "alpha"
+                            ],
+                            "type": "object"
+                          },
+                          "shadowOffsetX": {
+                            "type": "number"
+                          },
+                          "shadowOffsetY": {
+                            "type": "number"
+                          },
+                          "shadowOpacity": {
+                            "maximum": 1,
+                            "minimum": 0,
+                            "type": "number"
+                          }
+                        },
+                        "type": "object"
+                      },
                       "fill": {
                         "oneOf": [
                           {
@@ -2296,6 +2918,96 @@
                         "minLength": 1,
                         "type": "string"
                       },
+                      "effects": {
+                        "additionalProperties": false,
+                        "minProperties": 1,
+                        "properties": {
+                          "borderColor": {
+                            "additionalProperties": false,
+                            "properties": {
+                              "alpha": {
+                                "maximum": 1,
+                                "minimum": 0,
+                                "type": "number"
+                              },
+                              "blue": {
+                                "maximum": 1,
+                                "minimum": 0,
+                                "type": "number"
+                              },
+                              "green": {
+                                "maximum": 1,
+                                "minimum": 0,
+                                "type": "number"
+                              },
+                              "red": {
+                                "maximum": 1,
+                                "minimum": 0,
+                                "type": "number"
+                              }
+                            },
+                            "required": [
+                              "red",
+                              "green",
+                              "blue",
+                              "alpha"
+                            ],
+                            "type": "object"
+                          },
+                          "borderWidth": {
+                            "minimum": 0,
+                            "type": "number"
+                          },
+                          "shadowBlur": {
+                            "minimum": 0,
+                            "type": "number"
+                          },
+                          "shadowColor": {
+                            "additionalProperties": false,
+                            "properties": {
+                              "alpha": {
+                                "maximum": 1,
+                                "minimum": 0,
+                                "type": "number"
+                              },
+                              "blue": {
+                                "maximum": 1,
+                                "minimum": 0,
+                                "type": "number"
+                              },
+                              "green": {
+                                "maximum": 1,
+                                "minimum": 0,
+                                "type": "number"
+                              },
+                              "red": {
+                                "maximum": 1,
+                                "minimum": 0,
+                                "type": "number"
+                              }
+                            },
+                            "required": [
+                              "red",
+                              "green",
+                              "blue",
+                              "alpha"
+                            ],
+                            "type": "object"
+                          },
+                          "shadowOffsetX": {
+                            "type": "number"
+                          },
+                          "shadowOffsetY": {
+                            "type": "number"
+                          },
+                          "shadowOpacity": {
+                            "maximum": 1,
+                            "minimum": 0,
+                            "type": "number"
+                          }
+                        },
+                        "type": "object"
+                      },
                       "opacity": {
                         "maximum": 1,
                         "minimum": 0,
@@ -2367,10 +3079,239 @@
                         "minimum": 0,
                         "type": "number"
                       },
+                      "effects": {
+                        "additionalProperties": false,
+                        "minProperties": 1,
+                        "properties": {
+                          "borderColor": {
+                            "additionalProperties": false,
+                            "properties": {
+                              "alpha": {
+                                "maximum": 1,
+                                "minimum": 0,
+                                "type": "number"
+                              },
+                              "blue": {
+                                "maximum": 1,
+                                "minimum": 0,
+                                "type": "number"
+                              },
+                              "green": {
+                                "maximum": 1,
+                                "minimum": 0,
+                                "type": "number"
+                              },
+                              "red": {
+                                "maximum": 1,
+                                "minimum": 0,
+                                "type": "number"
+                              }
+                            },
+                            "required": [
+                              "red",
+                              "green",
+                              "blue",
+                              "alpha"
+                            ],
+                            "type": "object"
+                          },
+                          "borderWidth": {
+                            "minimum": 0,
+                            "type": "number"
+                          },
+                          "shadowBlur": {
+                            "minimum": 0,
+                            "type": "number"
+                          },
+                          "shadowColor": {
+                            "additionalProperties": false,
+                            "properties": {
+                              "alpha": {
+                                "maximum": 1,
+                                "minimum": 0,
+                                "type": "number"
+                              },
+                              "blue": {
+                                "maximum": 1,
+                                "minimum": 0,
+                                "type": "number"
+                              },
+                              "green": {
+                                "maximum": 1,
+                                "minimum": 0,
+                                "type": "number"
+                              },
+                              "red": {
+                                "maximum": 1,
+                                "minimum": 0,
+                                "type": "number"
+                              }
+                            },
+                            "required": [
+                              "red",
+                              "green",
+                              "blue",
+                              "alpha"
+                            ],
+                            "type": "object"
+                          },
+                          "shadowOffsetX": {
+                            "type": "number"
+                          },
+                          "shadowOffsetY": {
+                            "type": "number"
+                          },
+                          "shadowOpacity": {
+                            "maximum": 1,
+                            "minimum": 0,
+                            "type": "number"
+                          }
+                        },
+                        "type": "object"
+                      },
+                      "fill": {
+                        "oneOf": [
+                          {
+                            "additionalProperties": false,
+                            "properties": {
+                              "color": {
+                                "additionalProperties": false,
+                                "properties": {
+                                  "alpha": {
+                                    "maximum": 1,
+                                    "minimum": 0,
+                                    "type": "number"
+                                  },
+                                  "blue": {
+                                    "maximum": 1,
+                                    "minimum": 0,
+                                    "type": "number"
+                                  },
+                                  "green": {
+                                    "maximum": 1,
+                                    "minimum": 0,
+                                    "type": "number"
+                                  },
+                                  "red": {
+                                    "maximum": 1,
+                                    "minimum": 0,
+                                    "type": "number"
+                                  }
+                                },
+                                "required": [
+                                  "red",
+                                  "green",
+                                  "blue",
+                                  "alpha"
+                                ],
+                                "type": "object"
+                              },
+                              "kind": {
+                                "enum": [
+                                  "solid"
+                                ],
+                                "type": "string"
+                              }
+                            },
+                            "required": [
+                              "kind",
+                              "color"
+                            ],
+                            "type": "object"
+                          },
+                          {
+                            "additionalProperties": false,
+                            "properties": {
+                              "endColor": {
+                                "additionalProperties": false,
+                                "properties": {
+                                  "alpha": {
+                                    "maximum": 1,
+                                    "minimum": 0,
+                                    "type": "number"
+                                  },
+                                  "blue": {
+                                    "maximum": 1,
+                                    "minimum": 0,
+                                    "type": "number"
+                                  },
+                                  "green": {
+                                    "maximum": 1,
+                                    "minimum": 0,
+                                    "type": "number"
+                                  },
+                                  "red": {
+                                    "maximum": 1,
+                                    "minimum": 0,
+                                    "type": "number"
+                                  }
+                                },
+                                "required": [
+                                  "red",
+                                  "green",
+                                  "blue",
+                                  "alpha"
+                                ],
+                                "type": "object"
+                              },
+                              "kind": {
+                                "enum": [
+                                  "gradient"
+                                ],
+                                "type": "string"
+                              },
+                              "startColor": {
+                                "additionalProperties": false,
+                                "properties": {
+                                  "alpha": {
+                                    "maximum": 1,
+                                    "minimum": 0,
+                                    "type": "number"
+                                  },
+                                  "blue": {
+                                    "maximum": 1,
+                                    "minimum": 0,
+                                    "type": "number"
+                                  },
+                                  "green": {
+                                    "maximum": 1,
+                                    "minimum": 0,
+                                    "type": "number"
+                                  },
+                                  "red": {
+                                    "maximum": 1,
+                                    "minimum": 0,
+                                    "type": "number"
+                                  }
+                                },
+                                "required": [
+                                  "red",
+                                  "green",
+                                  "blue",
+                                  "alpha"
+                                ],
+                                "type": "object"
+                              }
+                            },
+                            "required": [
+                              "kind",
+                              "startColor",
+                              "endColor"
+                            ],
+                            "type": "object"
+                          }
+                        ]
+                      },
                       "opacity": {
                         "maximum": 1,
                         "minimum": 0,
                         "type": "number"
+                      },
+                      "originalColors": {
+                        "enum": [
+                          true
+                        ],
+                        "type": "boolean"
                       },
                       "placement": {
                         "additionalProperties": false,
@@ -2651,6 +3592,96 @@
                           "blue",
                           "alpha"
                         ],
+                        "type": "object"
+                      },
+                      "effects": {
+                        "additionalProperties": false,
+                        "minProperties": 1,
+                        "properties": {
+                          "borderColor": {
+                            "additionalProperties": false,
+                            "properties": {
+                              "alpha": {
+                                "maximum": 1,
+                                "minimum": 0,
+                                "type": "number"
+                              },
+                              "blue": {
+                                "maximum": 1,
+                                "minimum": 0,
+                                "type": "number"
+                              },
+                              "green": {
+                                "maximum": 1,
+                                "minimum": 0,
+                                "type": "number"
+                              },
+                              "red": {
+                                "maximum": 1,
+                                "minimum": 0,
+                                "type": "number"
+                              }
+                            },
+                            "required": [
+                              "red",
+                              "green",
+                              "blue",
+                              "alpha"
+                            ],
+                            "type": "object"
+                          },
+                          "borderWidth": {
+                            "minimum": 0,
+                            "type": "number"
+                          },
+                          "shadowBlur": {
+                            "minimum": 0,
+                            "type": "number"
+                          },
+                          "shadowColor": {
+                            "additionalProperties": false,
+                            "properties": {
+                              "alpha": {
+                                "maximum": 1,
+                                "minimum": 0,
+                                "type": "number"
+                              },
+                              "blue": {
+                                "maximum": 1,
+                                "minimum": 0,
+                                "type": "number"
+                              },
+                              "green": {
+                                "maximum": 1,
+                                "minimum": 0,
+                                "type": "number"
+                              },
+                              "red": {
+                                "maximum": 1,
+                                "minimum": 0,
+                                "type": "number"
+                              }
+                            },
+                            "required": [
+                              "red",
+                              "green",
+                              "blue",
+                              "alpha"
+                            ],
+                            "type": "object"
+                          },
+                          "shadowOffsetX": {
+                            "type": "number"
+                          },
+                          "shadowOffsetY": {
+                            "type": "number"
+                          },
+                          "shadowOpacity": {
+                            "maximum": 1,
+                            "minimum": 0,
+                            "type": "number"
+                          }
+                        },
                         "type": "object"
                       },
                       "fill": {
@@ -4269,6 +5300,191 @@
               },
               "type": "object"
             },
+            "replaceAssets": {
+              "items": {
+                "additionalProperties": false,
+                "properties": {
+                  "reference": {
+                    "oneOf": [
+                      {
+                        "additionalProperties": false,
+                        "properties": {
+                          "id": {
+                            "format": "uuid",
+                            "type": "string"
+                          },
+                          "kind": {
+                            "enum": [
+                              "symbol"
+                            ],
+                            "type": "string"
+                          }
+                        },
+                        "required": [
+                          "kind",
+                          "id"
+                        ],
+                        "type": "object"
+                      },
+                      {
+                        "additionalProperties": false,
+                        "properties": {
+                          "id": {
+                            "format": "uuid",
+                            "type": "string"
+                          },
+                          "kind": {
+                            "enum": [
+                              "drawing"
+                            ],
+                            "type": "string"
+                          }
+                        },
+                        "required": [
+                          "kind",
+                          "id"
+                        ],
+                        "type": "object"
+                      },
+                      {
+                        "additionalProperties": false,
+                        "properties": {
+                          "id": {
+                            "format": "uuid",
+                            "type": "string"
+                          },
+                          "kind": {
+                            "enum": [
+                              "illustration"
+                            ],
+                            "type": "string"
+                          }
+                        },
+                        "required": [
+                          "kind",
+                          "id"
+                        ],
+                        "type": "object"
+                      },
+                      {
+                        "additionalProperties": false,
+                        "properties": {
+                          "id": {
+                            "format": "uuid",
+                            "type": "string"
+                          },
+                          "kind": {
+                            "enum": [
+                              "image"
+                            ],
+                            "type": "string"
+                          }
+                        },
+                        "required": [
+                          "kind",
+                          "id"
+                        ],
+                        "type": "object"
+                      }
+                    ]
+                  },
+                  "replacement": {
+                    "oneOf": [
+                      {
+                        "additionalProperties": false,
+                        "properties": {
+                          "kind": {
+                            "enum": [
+                              "symbol"
+                            ],
+                            "type": "string"
+                          },
+                          "symbolID": {
+                            "maxLength": 160,
+                            "minLength": 1,
+                            "type": "string"
+                          }
+                        },
+                        "required": [
+                          "kind",
+                          "symbolID"
+                        ],
+                        "type": "object"
+                      },
+                      {
+                        "additionalProperties": false,
+                        "properties": {
+                          "assetID": {
+                            "maxLength": 240,
+                            "minLength": 1,
+                            "type": "string"
+                          },
+                          "kind": {
+                            "enum": [
+                              "drawing",
+                              "illustration"
+                            ],
+                            "type": "string"
+                          }
+                        },
+                        "required": [
+                          "kind",
+                          "assetID"
+                        ],
+                        "type": "object"
+                      },
+                      {
+                        "additionalProperties": false,
+                        "properties": {
+                          "kind": {
+                            "enum": [
+                              "image"
+                            ],
+                            "type": "string"
+                          },
+                          "source": {
+                            "additionalProperties": false,
+                            "properties": {
+                              "kind": {
+                                "enum": [
+                                  "staged"
+                                ],
+                                "type": "string"
+                              },
+                              "ref": {
+                                "description": "Opaque one-shot reference returned by MCP-native transfer_inbound_artifact finalization, the normal inbound path. CLI raw STDIN staging through get_connection_status.inboundStaging remains a supported compatibility/diagnostic adapter. It is never a filesystem path.",
+                                "maxLength": 64,
+                                "minLength": 64,
+                                "pattern": "^[0-9a-f]{64}$",
+                                "type": "string"
+                              }
+                            },
+                            "required": [
+                              "kind",
+                              "ref"
+                            ],
+                            "type": "object"
+                          }
+                        },
+                        "required": [
+                          "kind",
+                          "source"
+                        ],
+                        "type": "object"
+                      }
+                    ]
+                  }
+                },
+                "required": [
+                  "reference",
+                  "replacement"
+                ],
+                "type": "object"
+              },
+              "maxItems": 50,
+              "minItems": 1,
+              "type": "array"
+            },
             "update": {
               "additionalProperties": false,
               "minProperties": 1,
@@ -4280,6 +5496,96 @@
                     "properties": {
                       "allowsOverflow": {
                         "type": "boolean"
+                      },
+                      "effects": {
+                        "additionalProperties": false,
+                        "minProperties": 1,
+                        "properties": {
+                          "borderColor": {
+                            "additionalProperties": false,
+                            "properties": {
+                              "alpha": {
+                                "maximum": 1,
+                                "minimum": 0,
+                                "type": "number"
+                              },
+                              "blue": {
+                                "maximum": 1,
+                                "minimum": 0,
+                                "type": "number"
+                              },
+                              "green": {
+                                "maximum": 1,
+                                "minimum": 0,
+                                "type": "number"
+                              },
+                              "red": {
+                                "maximum": 1,
+                                "minimum": 0,
+                                "type": "number"
+                              }
+                            },
+                            "required": [
+                              "red",
+                              "green",
+                              "blue",
+                              "alpha"
+                            ],
+                            "type": "object"
+                          },
+                          "borderWidth": {
+                            "minimum": 0,
+                            "type": "number"
+                          },
+                          "shadowBlur": {
+                            "minimum": 0,
+                            "type": "number"
+                          },
+                          "shadowColor": {
+                            "additionalProperties": false,
+                            "properties": {
+                              "alpha": {
+                                "maximum": 1,
+                                "minimum": 0,
+                                "type": "number"
+                              },
+                              "blue": {
+                                "maximum": 1,
+                                "minimum": 0,
+                                "type": "number"
+                              },
+                              "green": {
+                                "maximum": 1,
+                                "minimum": 0,
+                                "type": "number"
+                              },
+                              "red": {
+                                "maximum": 1,
+                                "minimum": 0,
+                                "type": "number"
+                              }
+                            },
+                            "required": [
+                              "red",
+                              "green",
+                              "blue",
+                              "alpha"
+                            ],
+                            "type": "object"
+                          },
+                          "shadowOffsetX": {
+                            "type": "number"
+                          },
+                          "shadowOffsetY": {
+                            "type": "number"
+                          },
+                          "shadowOpacity": {
+                            "maximum": 1,
+                            "minimum": 0,
+                            "type": "number"
+                          }
+                        },
+                        "type": "object"
                       },
                       "fill": {
                         "oneOf": [
@@ -4501,6 +5807,96 @@
                       "allowsOverflow": {
                         "type": "boolean"
                       },
+                      "effects": {
+                        "additionalProperties": false,
+                        "minProperties": 1,
+                        "properties": {
+                          "borderColor": {
+                            "additionalProperties": false,
+                            "properties": {
+                              "alpha": {
+                                "maximum": 1,
+                                "minimum": 0,
+                                "type": "number"
+                              },
+                              "blue": {
+                                "maximum": 1,
+                                "minimum": 0,
+                                "type": "number"
+                              },
+                              "green": {
+                                "maximum": 1,
+                                "minimum": 0,
+                                "type": "number"
+                              },
+                              "red": {
+                                "maximum": 1,
+                                "minimum": 0,
+                                "type": "number"
+                              }
+                            },
+                            "required": [
+                              "red",
+                              "green",
+                              "blue",
+                              "alpha"
+                            ],
+                            "type": "object"
+                          },
+                          "borderWidth": {
+                            "minimum": 0,
+                            "type": "number"
+                          },
+                          "shadowBlur": {
+                            "minimum": 0,
+                            "type": "number"
+                          },
+                          "shadowColor": {
+                            "additionalProperties": false,
+                            "properties": {
+                              "alpha": {
+                                "maximum": 1,
+                                "minimum": 0,
+                                "type": "number"
+                              },
+                              "blue": {
+                                "maximum": 1,
+                                "minimum": 0,
+                                "type": "number"
+                              },
+                              "green": {
+                                "maximum": 1,
+                                "minimum": 0,
+                                "type": "number"
+                              },
+                              "red": {
+                                "maximum": 1,
+                                "minimum": 0,
+                                "type": "number"
+                              }
+                            },
+                            "required": [
+                              "red",
+                              "green",
+                              "blue",
+                              "alpha"
+                            ],
+                            "type": "object"
+                          },
+                          "shadowOffsetX": {
+                            "type": "number"
+                          },
+                          "shadowOffsetY": {
+                            "type": "number"
+                          },
+                          "shadowOpacity": {
+                            "maximum": 1,
+                            "minimum": 0,
+                            "type": "number"
+                          }
+                        },
+                        "type": "object"
+                      },
                       "opacity": {
                         "maximum": 1,
                         "minimum": 0,
@@ -4593,10 +5989,239 @@
                         "minimum": 0,
                         "type": "number"
                       },
+                      "effects": {
+                        "additionalProperties": false,
+                        "minProperties": 1,
+                        "properties": {
+                          "borderColor": {
+                            "additionalProperties": false,
+                            "properties": {
+                              "alpha": {
+                                "maximum": 1,
+                                "minimum": 0,
+                                "type": "number"
+                              },
+                              "blue": {
+                                "maximum": 1,
+                                "minimum": 0,
+                                "type": "number"
+                              },
+                              "green": {
+                                "maximum": 1,
+                                "minimum": 0,
+                                "type": "number"
+                              },
+                              "red": {
+                                "maximum": 1,
+                                "minimum": 0,
+                                "type": "number"
+                              }
+                            },
+                            "required": [
+                              "red",
+                              "green",
+                              "blue",
+                              "alpha"
+                            ],
+                            "type": "object"
+                          },
+                          "borderWidth": {
+                            "minimum": 0,
+                            "type": "number"
+                          },
+                          "shadowBlur": {
+                            "minimum": 0,
+                            "type": "number"
+                          },
+                          "shadowColor": {
+                            "additionalProperties": false,
+                            "properties": {
+                              "alpha": {
+                                "maximum": 1,
+                                "minimum": 0,
+                                "type": "number"
+                              },
+                              "blue": {
+                                "maximum": 1,
+                                "minimum": 0,
+                                "type": "number"
+                              },
+                              "green": {
+                                "maximum": 1,
+                                "minimum": 0,
+                                "type": "number"
+                              },
+                              "red": {
+                                "maximum": 1,
+                                "minimum": 0,
+                                "type": "number"
+                              }
+                            },
+                            "required": [
+                              "red",
+                              "green",
+                              "blue",
+                              "alpha"
+                            ],
+                            "type": "object"
+                          },
+                          "shadowOffsetX": {
+                            "type": "number"
+                          },
+                          "shadowOffsetY": {
+                            "type": "number"
+                          },
+                          "shadowOpacity": {
+                            "maximum": 1,
+                            "minimum": 0,
+                            "type": "number"
+                          }
+                        },
+                        "type": "object"
+                      },
+                      "fill": {
+                        "oneOf": [
+                          {
+                            "additionalProperties": false,
+                            "properties": {
+                              "color": {
+                                "additionalProperties": false,
+                                "properties": {
+                                  "alpha": {
+                                    "maximum": 1,
+                                    "minimum": 0,
+                                    "type": "number"
+                                  },
+                                  "blue": {
+                                    "maximum": 1,
+                                    "minimum": 0,
+                                    "type": "number"
+                                  },
+                                  "green": {
+                                    "maximum": 1,
+                                    "minimum": 0,
+                                    "type": "number"
+                                  },
+                                  "red": {
+                                    "maximum": 1,
+                                    "minimum": 0,
+                                    "type": "number"
+                                  }
+                                },
+                                "required": [
+                                  "red",
+                                  "green",
+                                  "blue",
+                                  "alpha"
+                                ],
+                                "type": "object"
+                              },
+                              "kind": {
+                                "enum": [
+                                  "solid"
+                                ],
+                                "type": "string"
+                              }
+                            },
+                            "required": [
+                              "kind",
+                              "color"
+                            ],
+                            "type": "object"
+                          },
+                          {
+                            "additionalProperties": false,
+                            "properties": {
+                              "endColor": {
+                                "additionalProperties": false,
+                                "properties": {
+                                  "alpha": {
+                                    "maximum": 1,
+                                    "minimum": 0,
+                                    "type": "number"
+                                  },
+                                  "blue": {
+                                    "maximum": 1,
+                                    "minimum": 0,
+                                    "type": "number"
+                                  },
+                                  "green": {
+                                    "maximum": 1,
+                                    "minimum": 0,
+                                    "type": "number"
+                                  },
+                                  "red": {
+                                    "maximum": 1,
+                                    "minimum": 0,
+                                    "type": "number"
+                                  }
+                                },
+                                "required": [
+                                  "red",
+                                  "green",
+                                  "blue",
+                                  "alpha"
+                                ],
+                                "type": "object"
+                              },
+                              "kind": {
+                                "enum": [
+                                  "gradient"
+                                ],
+                                "type": "string"
+                              },
+                              "startColor": {
+                                "additionalProperties": false,
+                                "properties": {
+                                  "alpha": {
+                                    "maximum": 1,
+                                    "minimum": 0,
+                                    "type": "number"
+                                  },
+                                  "blue": {
+                                    "maximum": 1,
+                                    "minimum": 0,
+                                    "type": "number"
+                                  },
+                                  "green": {
+                                    "maximum": 1,
+                                    "minimum": 0,
+                                    "type": "number"
+                                  },
+                                  "red": {
+                                    "maximum": 1,
+                                    "minimum": 0,
+                                    "type": "number"
+                                  }
+                                },
+                                "required": [
+                                  "red",
+                                  "green",
+                                  "blue",
+                                  "alpha"
+                                ],
+                                "type": "object"
+                              }
+                            },
+                            "required": [
+                              "kind",
+                              "startColor",
+                              "endColor"
+                            ],
+                            "type": "object"
+                          }
+                        ]
+                      },
                       "opacity": {
                         "maximum": 1,
                         "minimum": 0,
                         "type": "number"
+                      },
+                      "originalColors": {
+                        "enum": [
+                          true
+                        ],
+                        "type": "boolean"
                       },
                       "placement": {
                         "additionalProperties": false,
@@ -4682,6 +6307,38 @@
                       "minLength": 1,
                       "type": "string"
                     },
+                    "frameColor": {
+                      "additionalProperties": false,
+                      "properties": {
+                        "alpha": {
+                          "maximum": 1,
+                          "minimum": 0,
+                          "type": "number"
+                        },
+                        "blue": {
+                          "maximum": 1,
+                          "minimum": 0,
+                          "type": "number"
+                        },
+                        "green": {
+                          "maximum": 1,
+                          "minimum": 0,
+                          "type": "number"
+                        },
+                        "red": {
+                          "maximum": 1,
+                          "minimum": 0,
+                          "type": "number"
+                        }
+                      },
+                      "required": [
+                        "red",
+                        "green",
+                        "blue",
+                        "alpha"
+                      ],
+                      "type": "object"
+                    },
                     "isVisible": {
                       "type": "boolean"
                     },
@@ -4743,7 +6400,8 @@
                     "style": {
                       "enum": [
                         "realDevice",
-                        "basic"
+                        "basic",
+                        "ui"
                       ],
                       "type": "string"
                     },
@@ -4982,6 +6640,96 @@
                           "blue",
                           "alpha"
                         ],
+                        "type": "object"
+                      },
+                      "effects": {
+                        "additionalProperties": false,
+                        "minProperties": 1,
+                        "properties": {
+                          "borderColor": {
+                            "additionalProperties": false,
+                            "properties": {
+                              "alpha": {
+                                "maximum": 1,
+                                "minimum": 0,
+                                "type": "number"
+                              },
+                              "blue": {
+                                "maximum": 1,
+                                "minimum": 0,
+                                "type": "number"
+                              },
+                              "green": {
+                                "maximum": 1,
+                                "minimum": 0,
+                                "type": "number"
+                              },
+                              "red": {
+                                "maximum": 1,
+                                "minimum": 0,
+                                "type": "number"
+                              }
+                            },
+                            "required": [
+                              "red",
+                              "green",
+                              "blue",
+                              "alpha"
+                            ],
+                            "type": "object"
+                          },
+                          "borderWidth": {
+                            "minimum": 0,
+                            "type": "number"
+                          },
+                          "shadowBlur": {
+                            "minimum": 0,
+                            "type": "number"
+                          },
+                          "shadowColor": {
+                            "additionalProperties": false,
+                            "properties": {
+                              "alpha": {
+                                "maximum": 1,
+                                "minimum": 0,
+                                "type": "number"
+                              },
+                              "blue": {
+                                "maximum": 1,
+                                "minimum": 0,
+                                "type": "number"
+                              },
+                              "green": {
+                                "maximum": 1,
+                                "minimum": 0,
+                                "type": "number"
+                              },
+                              "red": {
+                                "maximum": 1,
+                                "minimum": 0,
+                                "type": "number"
+                              }
+                            },
+                            "required": [
+                              "red",
+                              "green",
+                              "blue",
+                              "alpha"
+                            ],
+                            "type": "object"
+                          },
+                          "shadowOffsetX": {
+                            "type": "number"
+                          },
+                          "shadowOffsetY": {
+                            "type": "number"
+                          },
+                          "shadowOpacity": {
+                            "maximum": 1,
+                            "minimum": 0,
+                            "type": "number"
+                          }
+                        },
                         "type": "object"
                       },
                       "fill": {
@@ -10732,7 +12480,753 @@
       }
     }
   ],
-  "serverVersion": "6.4.0",
+  "publicApp": [
+    {
+      "annotations": {
+        "destructiveHint": false,
+        "openWorldHint": false,
+        "readOnlyHint": true
+      },
+      "description": "Read the project's public app association and persistence without contacting the App Store or changing the project. Reconciles an uncertain public link. Exact project/session required. Public listing association only: no API key, ASC authentication, verified Target, locales or publishing authority. Never substitute this link for the existing Target workflow. A conflicting publishing Target must be resolved by the user. Reuse the exact observed session. Do not infer identity or publishing authority from a public listing.",
+      "inputSchema": {
+        "additionalProperties": false,
+        "properties": {
+          "projectID": {
+            "format": "uuid",
+            "type": "string"
+          },
+          "projectSessionID": {
+            "format": "uuid",
+            "type": "string"
+          }
+        },
+        "required": [
+          "projectID",
+          "projectSessionID"
+        ],
+        "type": "object"
+      },
+      "name": "read_public_app",
+      "outputSchema": {
+        "additionalProperties": false,
+        "properties": {
+          "candidates": {
+            "items": {
+              "additionalProperties": false,
+              "properties": {
+                "app": {
+                  "additionalProperties": false,
+                  "properties": {
+                    "appID": {
+                      "maxLength": 4096,
+                      "minLength": 1,
+                      "type": "string"
+                    },
+                    "bundleID": {
+                      "anyOf": [
+                        {
+                          "maxLength": 4096,
+                          "minLength": 1,
+                          "type": "string"
+                        },
+                        {
+                          "type": "null"
+                        }
+                      ]
+                    },
+                    "developer": {
+                      "maxLength": 4096,
+                      "minLength": 1,
+                      "type": "string"
+                    },
+                    "name": {
+                      "maxLength": 4096,
+                      "minLength": 1,
+                      "type": "string"
+                    },
+                    "storeURL": {
+                      "anyOf": [
+                        {
+                          "maxLength": 4096,
+                          "minLength": 1,
+                          "type": "string"
+                        },
+                        {
+                          "type": "null"
+                        }
+                      ]
+                    }
+                  },
+                  "required": [
+                    "appID",
+                    "bundleID",
+                    "developer",
+                    "name",
+                    "storeURL"
+                  ],
+                  "type": "object"
+                },
+                "candidateRef": {
+                  "format": "uuid",
+                  "type": "string"
+                }
+              },
+              "required": [
+                "app",
+                "candidateRef"
+              ],
+              "type": "object"
+            },
+            "maxItems": 10,
+            "type": "array"
+          },
+          "contract": {
+            "enum": [
+              "mcp-public-app-01"
+            ],
+            "type": "string"
+          },
+          "linkedApp": {
+            "anyOf": [
+              {
+                "additionalProperties": false,
+                "properties": {
+                  "appID": {
+                    "maxLength": 4096,
+                    "minLength": 1,
+                    "type": "string"
+                  },
+                  "bundleID": {
+                    "anyOf": [
+                      {
+                        "maxLength": 4096,
+                        "minLength": 1,
+                        "type": "string"
+                      },
+                      {
+                        "type": "null"
+                      }
+                    ]
+                  },
+                  "developer": {
+                    "maxLength": 4096,
+                    "minLength": 1,
+                    "type": "string"
+                  },
+                  "name": {
+                    "maxLength": 4096,
+                    "minLength": 1,
+                    "type": "string"
+                  },
+                  "storeURL": {
+                    "anyOf": [
+                      {
+                        "maxLength": 4096,
+                        "minLength": 1,
+                        "type": "string"
+                      },
+                      {
+                        "type": "null"
+                      }
+                    ]
+                  }
+                },
+                "required": [
+                  "appID",
+                  "bundleID",
+                  "developer",
+                  "name",
+                  "storeURL"
+                ],
+                "type": "object"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "persistence": {
+            "additionalProperties": false,
+            "properties": {
+              "committedGeneration": {
+                "minimum": 0,
+                "type": "integer"
+              },
+              "savedGeneration": {
+                "anyOf": [
+                  {
+                    "minimum": 0,
+                    "type": "integer"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              },
+              "state": {
+                "enum": [
+                  "pending",
+                  "saving",
+                  "saved",
+                  "failed",
+                  "needsUserAction"
+                ],
+                "type": "string"
+              }
+            },
+            "required": [
+              "committedGeneration",
+              "savedGeneration",
+              "state"
+            ],
+            "type": "object"
+          },
+          "projectID": {
+            "format": "uuid",
+            "type": "string"
+          },
+          "projectRevision": {
+            "minimum": 1,
+            "type": "integer"
+          },
+          "projectSessionID": {
+            "format": "uuid",
+            "type": "string"
+          },
+          "publishingAuthority": {
+            "enum": [
+              false
+            ],
+            "type": "boolean"
+          },
+          "status": {
+            "enum": [
+              "PUBLIC_APP_LINKED",
+              "NO_PUBLIC_APP_LINKED",
+              "PUBLIC_APP_CANDIDATES"
+            ],
+            "type": "string"
+          }
+        },
+        "required": [
+          "candidates",
+          "contract",
+          "linkedApp",
+          "persistence",
+          "projectID",
+          "projectRevision",
+          "projectSessionID",
+          "publishingAuthority",
+          "status"
+        ],
+        "type": "object"
+      }
+    },
+    {
+      "annotations": {
+        "destructiveHint": false,
+        "openWorldHint": true,
+        "readOnlyHint": true
+      },
+      "description": "Search the public App Store by user-supplied app name or App Store URL and two-letter storefront country. Returns at most ten candidates with short-lived session-bound candidateRef values. Search does not link. Ask when identity is ambiguous; never select the first result by default. Exact project/session required. Public listing association only: no API key, ASC authentication, verified Target, locales or publishing authority. Never substitute this link for the existing Target workflow. A conflicting publishing Target must be resolved by the user. Reuse the exact observed session. Do not infer identity or publishing authority from a public listing.",
+      "inputSchema": {
+        "additionalProperties": false,
+        "properties": {
+          "country": {
+            "pattern": "^[A-Za-z]{2}$",
+            "type": "string"
+          },
+          "projectID": {
+            "format": "uuid",
+            "type": "string"
+          },
+          "projectSessionID": {
+            "format": "uuid",
+            "type": "string"
+          },
+          "query": {
+            "maxLength": 512,
+            "minLength": 1,
+            "type": "string"
+          }
+        },
+        "required": [
+          "country",
+          "projectID",
+          "projectSessionID",
+          "query"
+        ],
+        "type": "object"
+      },
+      "name": "search_public_apps",
+      "outputSchema": {
+        "additionalProperties": false,
+        "properties": {
+          "candidates": {
+            "items": {
+              "additionalProperties": false,
+              "properties": {
+                "app": {
+                  "additionalProperties": false,
+                  "properties": {
+                    "appID": {
+                      "maxLength": 4096,
+                      "minLength": 1,
+                      "type": "string"
+                    },
+                    "bundleID": {
+                      "anyOf": [
+                        {
+                          "maxLength": 4096,
+                          "minLength": 1,
+                          "type": "string"
+                        },
+                        {
+                          "type": "null"
+                        }
+                      ]
+                    },
+                    "developer": {
+                      "maxLength": 4096,
+                      "minLength": 1,
+                      "type": "string"
+                    },
+                    "name": {
+                      "maxLength": 4096,
+                      "minLength": 1,
+                      "type": "string"
+                    },
+                    "storeURL": {
+                      "anyOf": [
+                        {
+                          "maxLength": 4096,
+                          "minLength": 1,
+                          "type": "string"
+                        },
+                        {
+                          "type": "null"
+                        }
+                      ]
+                    }
+                  },
+                  "required": [
+                    "appID",
+                    "bundleID",
+                    "developer",
+                    "name",
+                    "storeURL"
+                  ],
+                  "type": "object"
+                },
+                "candidateRef": {
+                  "format": "uuid",
+                  "type": "string"
+                }
+              },
+              "required": [
+                "app",
+                "candidateRef"
+              ],
+              "type": "object"
+            },
+            "maxItems": 10,
+            "type": "array"
+          },
+          "contract": {
+            "enum": [
+              "mcp-public-app-01"
+            ],
+            "type": "string"
+          },
+          "linkedApp": {
+            "anyOf": [
+              {
+                "additionalProperties": false,
+                "properties": {
+                  "appID": {
+                    "maxLength": 4096,
+                    "minLength": 1,
+                    "type": "string"
+                  },
+                  "bundleID": {
+                    "anyOf": [
+                      {
+                        "maxLength": 4096,
+                        "minLength": 1,
+                        "type": "string"
+                      },
+                      {
+                        "type": "null"
+                      }
+                    ]
+                  },
+                  "developer": {
+                    "maxLength": 4096,
+                    "minLength": 1,
+                    "type": "string"
+                  },
+                  "name": {
+                    "maxLength": 4096,
+                    "minLength": 1,
+                    "type": "string"
+                  },
+                  "storeURL": {
+                    "anyOf": [
+                      {
+                        "maxLength": 4096,
+                        "minLength": 1,
+                        "type": "string"
+                      },
+                      {
+                        "type": "null"
+                      }
+                    ]
+                  }
+                },
+                "required": [
+                  "appID",
+                  "bundleID",
+                  "developer",
+                  "name",
+                  "storeURL"
+                ],
+                "type": "object"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "persistence": {
+            "additionalProperties": false,
+            "properties": {
+              "committedGeneration": {
+                "minimum": 0,
+                "type": "integer"
+              },
+              "savedGeneration": {
+                "anyOf": [
+                  {
+                    "minimum": 0,
+                    "type": "integer"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              },
+              "state": {
+                "enum": [
+                  "pending",
+                  "saving",
+                  "saved",
+                  "failed",
+                  "needsUserAction"
+                ],
+                "type": "string"
+              }
+            },
+            "required": [
+              "committedGeneration",
+              "savedGeneration",
+              "state"
+            ],
+            "type": "object"
+          },
+          "projectID": {
+            "format": "uuid",
+            "type": "string"
+          },
+          "projectRevision": {
+            "minimum": 1,
+            "type": "integer"
+          },
+          "projectSessionID": {
+            "format": "uuid",
+            "type": "string"
+          },
+          "publishingAuthority": {
+            "enum": [
+              false
+            ],
+            "type": "boolean"
+          },
+          "status": {
+            "enum": [
+              "PUBLIC_APP_LINKED",
+              "NO_PUBLIC_APP_LINKED",
+              "PUBLIC_APP_CANDIDATES"
+            ],
+            "type": "string"
+          }
+        },
+        "required": [
+          "candidates",
+          "contract",
+          "linkedApp",
+          "persistence",
+          "projectID",
+          "projectRevision",
+          "projectSessionID",
+          "publishingAuthority",
+          "status"
+        ],
+        "type": "object"
+      }
+    },
+    {
+      "annotations": {
+        "destructiveHint": false,
+        "openWorldHint": false,
+        "readOnlyHint": false
+      },
+      "description": "Explicitly link one observed public app candidate to this project. Supply candidateRef and expectedProjectRevision from the observation. Preserves an existing matching publishing Target; refuses a conflicting one. Omitted project content is unchanged. Check returned persistence. After an uncertain response, read_public_app before deciding any further action; never replay blindly. Exact project/session required. Public listing association only: no API key, ASC authentication, verified Target, locales or publishing authority. Never substitute this link for the existing Target workflow. A conflicting publishing Target must be resolved by the user. Reuse the exact observed session. Do not infer identity or publishing authority from a public listing.",
+      "inputSchema": {
+        "additionalProperties": false,
+        "properties": {
+          "candidateRef": {
+            "format": "uuid",
+            "type": "string"
+          },
+          "expectedProjectRevision": {
+            "minimum": 1,
+            "type": "integer"
+          },
+          "projectID": {
+            "format": "uuid",
+            "type": "string"
+          },
+          "projectSessionID": {
+            "format": "uuid",
+            "type": "string"
+          }
+        },
+        "required": [
+          "candidateRef",
+          "expectedProjectRevision",
+          "projectID",
+          "projectSessionID"
+        ],
+        "type": "object"
+      },
+      "name": "link_public_app",
+      "outputSchema": {
+        "additionalProperties": false,
+        "properties": {
+          "candidates": {
+            "items": {
+              "additionalProperties": false,
+              "properties": {
+                "app": {
+                  "additionalProperties": false,
+                  "properties": {
+                    "appID": {
+                      "maxLength": 4096,
+                      "minLength": 1,
+                      "type": "string"
+                    },
+                    "bundleID": {
+                      "anyOf": [
+                        {
+                          "maxLength": 4096,
+                          "minLength": 1,
+                          "type": "string"
+                        },
+                        {
+                          "type": "null"
+                        }
+                      ]
+                    },
+                    "developer": {
+                      "maxLength": 4096,
+                      "minLength": 1,
+                      "type": "string"
+                    },
+                    "name": {
+                      "maxLength": 4096,
+                      "minLength": 1,
+                      "type": "string"
+                    },
+                    "storeURL": {
+                      "anyOf": [
+                        {
+                          "maxLength": 4096,
+                          "minLength": 1,
+                          "type": "string"
+                        },
+                        {
+                          "type": "null"
+                        }
+                      ]
+                    }
+                  },
+                  "required": [
+                    "appID",
+                    "bundleID",
+                    "developer",
+                    "name",
+                    "storeURL"
+                  ],
+                  "type": "object"
+                },
+                "candidateRef": {
+                  "format": "uuid",
+                  "type": "string"
+                }
+              },
+              "required": [
+                "app",
+                "candidateRef"
+              ],
+              "type": "object"
+            },
+            "maxItems": 10,
+            "type": "array"
+          },
+          "contract": {
+            "enum": [
+              "mcp-public-app-01"
+            ],
+            "type": "string"
+          },
+          "linkedApp": {
+            "anyOf": [
+              {
+                "additionalProperties": false,
+                "properties": {
+                  "appID": {
+                    "maxLength": 4096,
+                    "minLength": 1,
+                    "type": "string"
+                  },
+                  "bundleID": {
+                    "anyOf": [
+                      {
+                        "maxLength": 4096,
+                        "minLength": 1,
+                        "type": "string"
+                      },
+                      {
+                        "type": "null"
+                      }
+                    ]
+                  },
+                  "developer": {
+                    "maxLength": 4096,
+                    "minLength": 1,
+                    "type": "string"
+                  },
+                  "name": {
+                    "maxLength": 4096,
+                    "minLength": 1,
+                    "type": "string"
+                  },
+                  "storeURL": {
+                    "anyOf": [
+                      {
+                        "maxLength": 4096,
+                        "minLength": 1,
+                        "type": "string"
+                      },
+                      {
+                        "type": "null"
+                      }
+                    ]
+                  }
+                },
+                "required": [
+                  "appID",
+                  "bundleID",
+                  "developer",
+                  "name",
+                  "storeURL"
+                ],
+                "type": "object"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "persistence": {
+            "additionalProperties": false,
+            "properties": {
+              "committedGeneration": {
+                "minimum": 0,
+                "type": "integer"
+              },
+              "savedGeneration": {
+                "anyOf": [
+                  {
+                    "minimum": 0,
+                    "type": "integer"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              },
+              "state": {
+                "enum": [
+                  "pending",
+                  "saving",
+                  "saved",
+                  "failed",
+                  "needsUserAction"
+                ],
+                "type": "string"
+              }
+            },
+            "required": [
+              "committedGeneration",
+              "savedGeneration",
+              "state"
+            ],
+            "type": "object"
+          },
+          "projectID": {
+            "format": "uuid",
+            "type": "string"
+          },
+          "projectRevision": {
+            "minimum": 1,
+            "type": "integer"
+          },
+          "projectSessionID": {
+            "format": "uuid",
+            "type": "string"
+          },
+          "publishingAuthority": {
+            "enum": [
+              false
+            ],
+            "type": "boolean"
+          },
+          "status": {
+            "enum": [
+              "PUBLIC_APP_LINKED",
+              "NO_PUBLIC_APP_LINKED",
+              "PUBLIC_APP_CANDIDATES"
+            ],
+            "type": "string"
+          }
+        },
+        "required": [
+          "candidates",
+          "contract",
+          "linkedApp",
+          "persistence",
+          "projectID",
+          "projectRevision",
+          "projectSessionID",
+          "publishingAuthority",
+          "status"
+        ],
+        "type": "object"
+      }
+    }
+  ],
+  "serverVersion": "6.5.0",
   "shipping": [
     {
       "annotations": {
@@ -14046,5 +16540,5 @@
       }
     }
   ],
-  "toolCount": 37
+  "toolCount": 40
 }

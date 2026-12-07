@@ -17,21 +17,21 @@ Shipper Plugin connects Codex to the Shipper macOS app, giving it the tools and 
 
 Your projects remain editable in Shipper throughout the workflow.
 
-## What's new in Shipper Plugin 1.0.2
+## What's new in Shipper Plugin 1.0.3
 
-Shipper Plugin 1.0.2 expands the App Store workflow available through Codex:
+Shipper Plugin 1.0.3 adds support for the editing capabilities in Shipper 1.3:
 
-- **Apple App Asset Library:** image publishing now uses Apple’s App Asset Library, introduced with App Store Connect API 4.5.1, replacing the deprecated screenshot-set API.
-- **iPhone Duo screenshots:** create, adapt, localize, and publish screenshots for Apple’s iPhone Duo format.
-- **Header and Search assets:** create and publish App Store Header and Search assets alongside your device screenshots.
-- **Better conversations with Codex:** clearer, product-focused progress messages, responses in the language of your request from the first message, and more useful guidance when Shipper is unavailable.
-- **More reliable publishing:** long-running Apple processing is followed until completion or a real failure, with safer results for each locale and recovery after interruptions.
+- **UI mockups:** create UI-style device mockups and customize their frame color.
+- **Graphic effects:** adjust borders and shadows on symbols, drawings, illustrations, and images.
+- **Asset replacement:** replace a graphic while keeping its placement and appearance.
+- **Public app association:** associate a project with an App Store listing without an API key. Publishing still requires your configured App Store Connect connection and permission.
+- **Native templates:** discover and create projects from the templates available in Shipper, including Austral.
 
-Shipper Plugin 1.0.2 requires [Shipper for macOS 1.2](https://apps.apple.com/app/apple-store/id6769785850) or later.
+Shipper Plugin 1.0.3 requires [Shipper for macOS 1.3](https://apps.apple.com/app/apple-store/id6769785850) or later.
 
 ## Requirements
 
-- Shipper for macOS 1.2 or later, installed at `/Applications/Shipper.app` from the [Mac App Store](https://apps.apple.com/app/apple-store/id6769785850).
+- Shipper for macOS 1.3 or later, installed at `/Applications/Shipper.app` from the [Mac App Store](https://apps.apple.com/app/apple-store/id6769785850).
 - **Allow Codex to connect** enabled in **Shipper → Settings… (`⌘,`) → Shipper Plugin**.
 - The current Codex desktop app or Codex CLI, running on the same Mac.
 
@@ -58,7 +58,7 @@ Install Shipper Plugin for me. Run these exact commands:
 codex plugin marketplace add shipper-screenshots/shipper-plugin
 codex plugin add shipper@shipper
 
-Then verify that shipper@shipper version 1.0.2 is installed and enabled.
+Then verify that shipper@shipper version 1.0.3 is installed and enabled.
 Do not modify Shipper.app or any Shipper project.
 ```
 
@@ -70,19 +70,19 @@ To confirm the installation manually, run:
 codex plugin list --json
 ```
 
-The list should contain `shipper@shipper`, version `1.0.2`, with the Plugin enabled.
+The list should contain `shipper@shipper`, version `1.0.3`, with the Plugin enabled.
 
 ### Test your installation and connection
 
 After restarting Codex, open a new chat and ask:
 
 ```text
-Verify that Shipper Plugin version 1.0.2 is installed and enabled, then check whether Shipper is connected.
+Verify that Shipper Plugin version 1.0.3 is installed and enabled, then check whether Shipper is connected.
 ```
 
 Codex should confirm:
 
-- `shipper@shipper` version `1.0.2` is installed and enabled;
+- `shipper@shipper` version `1.0.3` is installed and enabled;
 - Shipper is connected;
 - the active Shipper project, when one is open.
 

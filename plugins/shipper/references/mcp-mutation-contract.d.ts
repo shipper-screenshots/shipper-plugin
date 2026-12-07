@@ -1,5 +1,5 @@
 // GENERATED from canonical MCP tools/list inputSchemas. Do not edit manually.
-// MCP server: 6.4.0; tool count: 37.
+// MCP server: 6.5.0; tool count: 40.
 // Companion mcp-mutation-contract.json preserves every JSON Schema constraint.
 // This declaration exposes types, enums and required fields; numeric, array-size,
 // exclusivity and runtime authority checks still belong to the canonical MCP validator.
@@ -71,6 +71,7 @@ export type CreateCanvasArgumentsCompositionDrawingsItem = {
   "allowsOverflow"?: boolean;
   // JSON Schema: {"maxLength": 240, "minLength": 1}
   "assetID": string;
+  "effects"?: CreateCanvasArgumentsCompositionDrawingsItemEffects;
   "fill"?: CreateCanvasArgumentsCompositionBackgroundVariant0 | CreateCanvasArgumentsCompositionBackgroundVariant1;
   // JSON Schema: {"maximum": 1, "minimum": 0}
   "opacity"?: number;
@@ -80,6 +81,20 @@ export type CreateCanvasArgumentsCompositionDrawingsItem = {
   // JSON Schema: {"minimum": 0}
   "size"?: number;
   "zIndex"?: number;
+};
+
+export type CreateCanvasArgumentsCompositionDrawingsItemEffects = {
+  // JSON Schema minProperties: 1
+  "borderColor"?: CreateCanvasArgumentsCompositionBackgroundVariant0Color;
+  // JSON Schema: {"minimum": 0}
+  "borderWidth"?: number;
+  // JSON Schema: {"minimum": 0}
+  "shadowBlur"?: number;
+  "shadowColor"?: CreateCanvasArgumentsCompositionBackgroundVariant0Color;
+  "shadowOffsetX"?: number;
+  "shadowOffsetY"?: number;
+  // JSON Schema: {"maximum": 1, "minimum": 0}
+  "shadowOpacity"?: number;
 };
 
 export type CreateCanvasArgumentsCompositionDrawingsItemPlacement = {
@@ -93,6 +108,7 @@ export type CreateCanvasArgumentsCompositionIllustrationsItem = {
   "allowsOverflow"?: boolean;
   // JSON Schema: {"maxLength": 240, "minLength": 1}
   "assetID": string;
+  "effects"?: CreateCanvasArgumentsCompositionDrawingsItemEffects;
   // JSON Schema: {"maximum": 1, "minimum": 0}
   "opacity"?: number;
   "placement"?: CreateCanvasArgumentsCompositionDrawingsItemPlacement;
@@ -107,8 +123,11 @@ export type CreateCanvasArgumentsCompositionImagesItem = {
   "allowsOverflow"?: boolean;
   // JSON Schema: {"minimum": 0}
   "cornerRadius"?: number;
+  "effects"?: CreateCanvasArgumentsCompositionDrawingsItemEffects;
+  "fill"?: CreateCanvasArgumentsCompositionBackgroundVariant0 | CreateCanvasArgumentsCompositionBackgroundVariant1;
   // JSON Schema: {"maximum": 1, "minimum": 0}
   "opacity"?: number;
+  "originalColors"?: true;
   "placement"?: CreateCanvasArgumentsCompositionImagesItemPlacement;
   // JSON Schema: {"maximum": 360, "minimum": -360}
   "rotationDegrees"?: number;
@@ -136,6 +155,7 @@ export type CreateCanvasArgumentsCompositionMockup = {
   "allowsOverflow"?: boolean;
   // JSON Schema: {"maxLength": 240, "minLength": 1}
   "deviceDefinitionID"?: string;
+  "frameColor"?: CreateCanvasArgumentsCompositionBackgroundVariant0Color;
   "isVisible"?: boolean;
   "offset"?: CreateCanvasArgumentsCompositionMockupOffset;
   // JSON Schema: {"maximum": 360, "minimum": -360}
@@ -148,7 +168,7 @@ export type CreateCanvasArgumentsCompositionMockup = {
   "shadow"?: number;
   // JSON Schema: {"minimum": 0}
   "sizePercent"?: number;
-  "style"?: "realDevice" | "basic";
+  "style"?: "realDevice" | "basic" | "ui";
   "zIndex"?: number;
 };
 
@@ -160,6 +180,7 @@ export type CreateCanvasArgumentsCompositionMockupOffset = {
 export type CreateCanvasArgumentsCompositionSymbolsItem = {
   "allowsOverflow"?: boolean;
   "color"?: CreateCanvasArgumentsCompositionBackgroundVariant0Color;
+  "effects"?: CreateCanvasArgumentsCompositionDrawingsItemEffects;
   "fill"?: CreateCanvasArgumentsCompositionBackgroundVariant0 | CreateCanvasArgumentsCompositionBackgroundVariant1;
   // JSON Schema: {"maximum": 1, "minimum": 0}
   "opacity"?: number;
@@ -255,6 +276,8 @@ export type EditCanvasArgumentsChanges = {
   "delete"?: Array<EditCanvasArgumentsChangesDeleteItemVariant0 | EditCanvasArgumentsChangesDeleteItemVariant1 | EditCanvasArgumentsChangesDeleteItemVariant2 | EditCanvasArgumentsChangesDeleteItemVariant3 | EditCanvasArgumentsChangesDeleteItemVariant4 | EditCanvasArgumentsChangesDeleteItemVariant5 | EditCanvasArgumentsChangesDeleteItemVariant6>;
   "group"?: EditCanvasArgumentsChangesGroup;
   "helpers"?: EditCanvasArgumentsChangesHelpers;
+  // JSON Schema: {"maxItems": 50, "minItems": 1}
+  "replaceAssets"?: Array<EditCanvasArgumentsChangesReplaceAssetsItem>;
   "update"?: EditCanvasArgumentsChangesUpdate;
 };
 
@@ -433,6 +456,28 @@ export type EditCanvasArgumentsChangesHelpersTextStyleTransferItem = {
   "targets": Array<EditCanvasArgumentsChangesDeleteItemVariant0>;
 };
 
+export type EditCanvasArgumentsChangesReplaceAssetsItem = {
+  "reference": EditCanvasArgumentsChangesDeleteItemVariant1 | EditCanvasArgumentsChangesDeleteItemVariant3 | EditCanvasArgumentsChangesDeleteItemVariant2 | EditCanvasArgumentsChangesDeleteItemVariant4;
+  "replacement": EditCanvasArgumentsChangesReplaceAssetsItemReplacementVariant0 | EditCanvasArgumentsChangesReplaceAssetsItemReplacementVariant1 | EditCanvasArgumentsChangesReplaceAssetsItemReplacementVariant2;
+};
+
+export type EditCanvasArgumentsChangesReplaceAssetsItemReplacementVariant0 = {
+  "kind": "symbol";
+  // JSON Schema: {"maxLength": 160, "minLength": 1}
+  "symbolID": string;
+};
+
+export type EditCanvasArgumentsChangesReplaceAssetsItemReplacementVariant1 = {
+  // JSON Schema: {"maxLength": 240, "minLength": 1}
+  "assetID": string;
+  "kind": "drawing" | "illustration";
+};
+
+export type EditCanvasArgumentsChangesReplaceAssetsItemReplacementVariant2 = {
+  "kind": "image";
+  "source": CreateCanvasArgumentsCompositionImagesItemSource;
+};
+
 export type EditCanvasArgumentsChangesUpdate = {
   // JSON Schema minProperties: 1
   // JSON Schema: {"maxItems": 50, "minItems": 1}
@@ -453,6 +498,7 @@ export type EditCanvasArgumentsChangesUpdate = {
 export type EditCanvasArgumentsChangesUpdateDrawingsItem = {
   // JSON Schema minProperties: 2
   "allowsOverflow"?: boolean;
+  "effects"?: CreateCanvasArgumentsCompositionDrawingsItemEffects;
   "fill"?: CreateCanvasArgumentsCompositionBackgroundVariant0 | CreateCanvasArgumentsCompositionBackgroundVariant1;
   // JSON Schema: {"maximum": 1, "minimum": 0}
   "opacity"?: number;
@@ -468,6 +514,7 @@ export type EditCanvasArgumentsChangesUpdateDrawingsItem = {
 export type EditCanvasArgumentsChangesUpdateIllustrationsItem = {
   // JSON Schema minProperties: 2
   "allowsOverflow"?: boolean;
+  "effects"?: CreateCanvasArgumentsCompositionDrawingsItemEffects;
   // JSON Schema: {"maximum": 1, "minimum": 0}
   "opacity"?: number;
   "placement"?: CreateCanvasArgumentsCompositionDrawingsItemPlacement;
@@ -484,8 +531,11 @@ export type EditCanvasArgumentsChangesUpdateImagesItem = {
   "allowsOverflow"?: boolean;
   // JSON Schema: {"minimum": 0}
   "cornerRadius"?: number;
+  "effects"?: CreateCanvasArgumentsCompositionDrawingsItemEffects;
+  "fill"?: CreateCanvasArgumentsCompositionBackgroundVariant0 | CreateCanvasArgumentsCompositionBackgroundVariant1;
   // JSON Schema: {"maximum": 1, "minimum": 0}
   "opacity"?: number;
+  "originalColors"?: true;
   "placement"?: CreateCanvasArgumentsCompositionImagesItemPlacement;
   "reference": EditCanvasArgumentsChangesDeleteItemVariant4;
   // JSON Schema: {"maximum": 360, "minimum": -360}
@@ -500,6 +550,7 @@ export type EditCanvasArgumentsChangesUpdateMockup = {
   "allowsOverflow"?: boolean;
   // JSON Schema: {"maxLength": 240, "minLength": 1}
   "deviceDefinitionID"?: string;
+  "frameColor"?: CreateCanvasArgumentsCompositionBackgroundVariant0Color;
   "isVisible"?: boolean;
   "offset"?: CreateCanvasArgumentsCompositionMockupOffset;
   "reference": EditCanvasArgumentsChangesDeleteItemVariant5;
@@ -513,7 +564,7 @@ export type EditCanvasArgumentsChangesUpdateMockup = {
   "shadow"?: number;
   // JSON Schema: {"minimum": 0}
   "sizePercent"?: number;
-  "style"?: "realDevice" | "basic";
+  "style"?: "realDevice" | "basic" | "ui";
   "zIndex"?: number;
 };
 
@@ -534,6 +585,7 @@ export type EditCanvasArgumentsChangesUpdateSymbolsItem = {
   // JSON Schema minProperties: 2
   "allowsOverflow"?: boolean;
   "color"?: CreateCanvasArgumentsCompositionBackgroundVariant0Color;
+  "effects"?: CreateCanvasArgumentsCompositionDrawingsItemEffects;
   "fill"?: CreateCanvasArgumentsCompositionBackgroundVariant0 | CreateCanvasArgumentsCompositionBackgroundVariant1;
   // JSON Schema: {"maximum": 1, "minimum": 0}
   "opacity"?: number;
@@ -1276,6 +1328,68 @@ export type BindTargetArguments = {
   "versionID": string;
 };
 
+export type ReadPublicAppResult = {
+  // JSON Schema: {"maxItems": 10}
+  "candidates": Array<ReadPublicAppResultCandidatesItem>;
+  "contract": "mcp-public-app-01";
+  "linkedApp": ReadPublicAppResultCandidatesItemApp | null;
+  "persistence": ReadPublicAppResultPersistence;
+  // JSON Schema: {"format": "uuid"}
+  "projectID": string;
+  // JSON Schema: {"minimum": 1}
+  "projectRevision": number;
+  // JSON Schema: {"format": "uuid"}
+  "projectSessionID": string;
+  "publishingAuthority": false;
+  "status": "PUBLIC_APP_LINKED" | "NO_PUBLIC_APP_LINKED" | "PUBLIC_APP_CANDIDATES";
+};
+
+export type ReadPublicAppResultCandidatesItem = {
+  "app": ReadPublicAppResultCandidatesItemApp;
+  // JSON Schema: {"format": "uuid"}
+  "candidateRef": string;
+};
+
+export type ReadPublicAppResultCandidatesItemApp = {
+  // JSON Schema: {"maxLength": 4096, "minLength": 1}
+  "appID": string;
+  "bundleID": string | null;
+  // JSON Schema: {"maxLength": 4096, "minLength": 1}
+  "developer": string;
+  // JSON Schema: {"maxLength": 4096, "minLength": 1}
+  "name": string;
+  "storeURL": string | null;
+};
+
+export type ReadPublicAppResultPersistence = {
+  // JSON Schema: {"minimum": 0}
+  "committedGeneration": number;
+  "savedGeneration": number | null;
+  "state": "pending" | "saving" | "saved" | "failed" | "needsUserAction";
+};
+
+export type SearchPublicAppsArguments = {
+  // JSON Schema: {"pattern": "^[A-Za-z]{2}$"}
+  "country": string;
+  // JSON Schema: {"format": "uuid"}
+  "projectID": string;
+  // JSON Schema: {"format": "uuid"}
+  "projectSessionID": string;
+  // JSON Schema: {"maxLength": 512, "minLength": 1}
+  "query": string;
+};
+
+export type LinkPublicAppArguments = {
+  // JSON Schema: {"format": "uuid"}
+  "candidateRef": string;
+  // JSON Schema: {"minimum": 1}
+  "expectedProjectRevision": number;
+  // JSON Schema: {"format": "uuid"}
+  "projectID": string;
+  // JSON Schema: {"format": "uuid"}
+  "projectSessionID": string;
+};
+
 export type AdaptScreenshotSpecArguments = {
   "creationMode"?: "copyFirst" | "blank";
   "destinationSpecification": "iPhoneDynamicIslandMediumPortrait" | "iPhoneDynamicIslandMediumLandscape" | "iPhoneDuoPortrait" | "iPhoneDuoLandscape" | "iPhone65Portrait" | "iPhone65Landscape" | "iPhone69Portrait" | "iPad13Portrait" | "mac1280x800" | "mac2560x1600" | "appStoreHeader" | "appStoreSearch";
@@ -1730,6 +1844,12 @@ export type CreateProjectFromTemplateResult = OpenProjectResultVariant0 | Create
 export type RefreshTargetContextResult = ReadTargetContextResult;
 
 export type BindTargetResult = ReadTargetContextResult;
+
+export type ReadPublicAppArguments = ReadTargetContextArguments;
+
+export type SearchPublicAppsResult = ReadPublicAppResult;
+
+export type LinkPublicAppResult = ReadPublicAppResult;
 
 export type InspectProjectArguments = InspectProjectArgumentsVariant0 | InspectProjectArgumentsVariant1;
 

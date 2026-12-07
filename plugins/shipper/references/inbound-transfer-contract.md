@@ -32,7 +32,7 @@ Technical bounded PNG transfer in the already-connected helper; no image bytes t
 | `maxTotalStagedBytes` | `268435456` |
 | `maxWidth` | `8192` |
 | `partialRequestTimeoutSeconds` | `30` |
-| `serverVersion` | `6.4.0` |
+| `serverVersion` | `6.5.0` |
 | `tool` | `transfer_inbound_artifact` |
 | `ttlSeconds` | `300` |
 
